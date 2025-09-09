@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Enrollment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Client Course Registration</h1>
+    <form id="clientForm">
+      <input type="text" id="name" placeholder="Enter Name" required />
+      <input type="email" id="email" placeholder="Enter Email" required />
+      <select id="course" required>
+        <option value="">Select Course</option>
+        <option value="HTML">HTML</option>
+        <option value="CSS">CSS</option>
+        <option value="JavaScript">JavaScript</option>
+        <option value="Data Analytics">Data Analytics</option>
+        <option value="Python">Python </option>
+        <option value="Data science">Data science</option>
+        <option value="Full stack">Full stack</option>
+      </select>
+      <button type="submit">Add Client</button>
+    </form>
+
+    <div class="tables">
+      <div>
+        <h2>HTML Course</h2>
+        <table id="htmlTable">
+          <thead>
+            <tr><th>Name</th><th>Email</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div>
+        <h2>CSS Course</h2>
+        <table id="cssTable">
+          <thead>
+            <tr><th>Name</th><th>Email</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div>
+        <h2>JavaScript Course</h2>
+        <table id="jsTable">
+          <thead>
+            <tr><th>Name</th><th>Email</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+       <div>
+        <h2>Data Analytics Course</h2>
+        <table id="daTable">
+          <thead>
+            <tr><th>Name</th><th>Email</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div>
+        <h2>Python course</h2>
+        <table id="pyTable">
+          <thead>
+            <tr><th>Name</th><th>Email</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div>
+        <h2>Data science  course</h2>
+        <table id="dsTable">
+          <thead>
+            <tr><th>Name</th><th>Email</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div>
+        <h2>Full stack course</h2>
+        <table id="fsTable">
+          <thead>
+            <tr><th>Name</th><th>Email</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
